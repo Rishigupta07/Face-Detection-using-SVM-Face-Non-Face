@@ -9,4 +9,4 @@ artifacts/hog_dataset.npz
 *.pkl
 .env
 .DS_Store
-Thumbs.db
+Thumbs.dbdesktop.ini
