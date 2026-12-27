@@ -1,0 +1,6 @@
+numpy
+pillow
+joblib
+scikit-learn
+sentence-transformers
+streamlit

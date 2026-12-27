@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+dataset/
+artifacts/hog_dataset.npz
+*.joblib
+*.pkl
+.env
+.DS_Store
+Thumbs.db
