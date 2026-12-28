@@ -4,7 +4,7 @@ A Streamlit web application for classifying **face** vs. **non-face** images usi
 
 Instead of basic pixel matching, it uses dense visual embeddings (`clip-ViT-B-32`) paired with a scikit-learn **RBF SVM** pipeline (`StandardScaler` + `SVC`) for accurate binary image classification.
 
-🚀 **Live Demo:** [Add Streamlit App Link Here](https://your-app-url.streamlit.app)
+🚀 **Live Demo:** [Face vs. Non-Face Detector](https://face-detection-using-svm-face-non-face-ye8uedx3b8s2pnmoqf3em5.streamlit.app)
 
 ---
 

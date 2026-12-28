@@ -10,3 +10,4 @@ artifacts/hog_dataset.npz
 .env
 .DS_Store
 Thumbs.dbdesktop.ini
+desktop.ini
